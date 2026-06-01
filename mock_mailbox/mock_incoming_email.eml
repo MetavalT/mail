@@ -1,0 +1,30 @@
+From: vendor.supplier@example.com
+To: ingestion.pipeline@metaval-automation.local
+Subject: Submission of Technical Datasheets - Orifice Plates
+Date: Sat, 30 May 2026 14:00:00 +0530
+Content-Type: multipart/mixed; boundary="boundary_example_12345"
+
+--boundary_example_12345
+Content-Type: text/plain; charset="utf-8"
+
+Hello Engineering Team,
+
+Please find attached the latest instrumentation specifications and data sheets for the orifice plates review. Let us know if you find any discrepancies.
+
+Best regards,
+Supplier Support Dept.
+
+--boundary_example_12345
+Content-Type: application/pdf; name="EI00435-DATA SHEET.pdf"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="EI00435-DATA SHEET.pdf"
+
+JVBERi0xLjQKJeLjz9MKMSAwIG9iagogIDw8IC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAyIDAgUiA+
+PgplbmRvYmoKMiAwIG9iagogIDw8IC9UeXBlIC9QYWdlcyAvS2lkcyBbIDMgMCBSIF0gL0NvdW50
+IDEgPj4KZW5kb2JqCjMgMCBvYmoKICA8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDIgMCBSIC9NZWRp
+YUJveCBbIDAgMCA1OTUgODQyIF0gPj4KZW5kb2JqCnhyZWYKMCA0CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDAxOCAwMDAwMCBuIAowMDAwMDAwMDY5IDAwMDAwIG4gCjAwMDAwMDAxMjEgMDAw
+MDAgbYAKdHJhaWxlcgogIDw8IC9TaXplIDQgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjE3OAol
+JUVPRg==
+
+--boundary_example_12345--
